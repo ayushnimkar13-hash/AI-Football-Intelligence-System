@@ -1,0 +1,7 @@
+{
+  "role_detection": true,
+  "max_motion_kmh": 45,
+  "pitch_dimensions": [105, 68],
+  "manual_roles": {},
+  "attack_direction": {}
+}

@@ -1,0 +1,63 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Training datasets and outputs
+training/
+datasets/
+runs/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Tracking caches
+stubs/
+*.pkl
+
+# Generated analytics
+analytics_output/
+match_runs/
+Output_videos/
+Input_videos/
+
+# Installation backups
+backend_update_backups/
+dashboard_update_backups/
+*backup*/
+
+# Installation scripts
+install_backend_update.py
+install_dashboard_update.py
+
+# Logs and temporary files
+*.log
+*.tmp
+*.zip
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
