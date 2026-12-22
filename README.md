@@ -103,6 +103,19 @@ The runner creates fresh caches and a separate output workspace. Direct executio
 - [Changelog](CHANGELOG.md) — development milestones
 - [Credits](CREDITS.md) — attribution and distribution notes
 
+## Results
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 205728" src="https://github.com/user-attachments/assets/cf8fa919-3216-40f1-9a1b-3686fb08c4e9" />
+<img width="1150" height="860" alt="team_2_compact_shape" src="https://github.com/user-attachments/assets/e9c23f98-3dec-405f-8f7a-6815675a1071" />
+<img width="420" height="272" alt="combined_average_positions" src="https://github.com/user-attachments/assets/9e4fc9c6-183f-4159-9fea-ce9b3dc849c0" />
+<img width="420" height="272" alt="team_1_heatmap" src="https://github.com/user-attachments/assets/90224491-6fa9-4022-823c-9126dd3e93d2" />
+
+
+
+
+
+
+
 ## Project status
 
 Version 1.0 portfolio milestone — functional engineering research prototype. General jersey classification, robust ball tracking, automatic calibration, reliable goalkeeper association, verified formation estimation and independent accuracy benchmarking remain future work. Not intended for professional coaching decisions without further validation.
